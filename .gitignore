@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+*.orig
+npm-debug.log*
+yarn-error.log*
+
+# Build artifacts
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.cache/
